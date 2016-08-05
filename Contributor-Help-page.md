@@ -1,6 +1,8 @@
-# Use of Labels for PRs and issues
+# General help for contributors, covering labels, issues and pr work
 This wiki page is directed at all direct contributors to this project which have access to mark and order issues and pull requests.  
 It holds informational value in how to handle those.
+
+
 
 ## The Labels
 There are currently 14 labels, that can be grouped in two categories. Some can be used in both categories.
@@ -24,6 +26,8 @@ There are currently 14 labels, that can be grouped in two categories. Some can b
 * ![ready to merge](http://i.imgur.com/euQMQXv.png) If the review was successfull and everything is done, remove the work labels and add this. Don't merge directly, there may be conflicts we want to prevent. Let's decide on Discord together when a PR gets merged.
 * ![help wanted](http://i.imgur.com/LARGTSf.png) If a dev has questions and wants help with his PR, he can add this label to show that there are more than one persons that should work on that PR.
 
+
+
 ## Working with Issues
 ### Close Issues via PR
 I guess you know you can link issues with hashtag (#) and the correct number. PRs too. Make use of that feature to link issues that are connected and to close issues with PRs.  
@@ -38,3 +42,9 @@ I would suggest to open issues for every single bug/enhancement from that issue,
 
 ### Assignee
 Whoa, that's a cool thing. If one issue should be fixed by dev XY, add him. He can take it over. If you want to do an issue? Add yourself as assignee, then others know they don't have to do that. Assignees can also be used for PR code reviews.
+
+
+
+## Milestones
+Milestones will be defined by @Blossom, the owner of this tool, or the team together. They are usually new releases. When the nex release is set (we should not set dates, just release numbers), we have to order issues and PRs that should be included there and set the milestone.  
+A release can't be released if there are still open issues or PRs for it. If an issue or PR should be changed to a later milestone, talk with the other devs on Discord.
