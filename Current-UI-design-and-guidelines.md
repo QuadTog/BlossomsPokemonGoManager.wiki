@@ -5,7 +5,7 @@
 >Also, English is not my native language so bear with me.
 
 ## JavaFX
-To build the GUI, I thought we could use JavaFX. You can look at the maven plugin I included in the project [here](https://github.com/javafx-maven-plugin/javafx-maven-plugin). If you use [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neonr), here's the link to the [Eclipse Addon](http://download.eclipse.org/efxclipse/updates-released/2.3.0/site/)
+To build the GUI, I thought we could use JavaFX. If you use [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neonr), here's the link to the [Eclipse Addon](http://download.eclipse.org/efxclipse/updates-released/2.3.0/site/)
 ### MVC
 [Model-View-Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a widely used design pattern in making tools to manipulate data with a user interface. There are many variations of it but the principle mostly stays the same.
 ### FXML
